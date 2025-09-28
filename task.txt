@@ -1,0 +1,50 @@
+#to create git exercide dir we write command mkdir git_exercise
+
+mkdir git_exercise
+cd git_exercise
+
+#to initialise git repository at this dir we write the below command
+git init
+
+#to create a file one.py and to add content we can directly write like this echo"xyz" >one.py
+echo "print('one')"> one.py
+echo "x = [1, 2, 3]" >> one.py
+echo "y = [4, 5, 6]" >> one.py
+
+#to commit first we have to add it then we will commit with a message
+git add one.py
+git commit -m "Initial message"
+
+# to create new two.py file we will do same like one.py
+echo 'print("two")' > two.py
+
+#to get the status of file we need to write the following command
+#its showing untracked file two.py
+git status 
+
+#to create a new branch feature2 and also move in there we use the following
+git checkout -b feature-2
+
+
+#to commit two.py in feature2 we need simply add it then commit in inside feature2 branch
+git add two.py
+git commit -m "Add two.py"
+
+#to go to master we simply write git checkout branch name then write git merge (the second branch)
+git checkout master
+git merge feature-2
+
+#to create new branch and to move inside that we write the following
+git checkout -b feature-3
+
+#to create a .py file and write some content inside this we simply use
+echo 'print("three")' > three.py
+
+#to create readme.md file we simply use touch command and by using nano we can easily write the message
+touch README.md
+nano README.md
+
+#inside this we write " Hello, world!", then save this
+#to run this we need to make it executable using command python3 three.py
+
+#to commit four.py we need to create it first then
